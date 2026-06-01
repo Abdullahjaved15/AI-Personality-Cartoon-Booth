@@ -135,7 +135,7 @@ export default function ResultCard({ userData, onReset }: ResultCardProps) {
         {/* Main Character Image */}
         <div className="absolute bottom-16 left-1/2 -translate-x-1/2 w-[80%] h-[75%] z-10 flex items-end justify-center">
           <img 
-            src={filteredImage || photoUrl} 
+            src={filteredImage || photoUrl || ""} 
             alt="Cartoon Avatar" 
             crossOrigin="anonymous"
             className="w-full h-full object-cover object-top drop-shadow-[5px_5px_0_rgba(0,0,0,1)] rounded-t-full border-[4px] border-black bg-white"
